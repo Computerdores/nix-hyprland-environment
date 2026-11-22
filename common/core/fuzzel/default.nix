@@ -1,4 +1,4 @@
-{ pkgs, host, ... }:
+{ host, pkgs, ... }:
 let
     utils = pkgs.runCommand "utils" { } ''
         mkdir -p $out
@@ -19,6 +19,7 @@ in
         enable = true;
         settings = {
             main = {
+                terminal = "xdg-terminal-exec";
                 font = "JetBrainsMono Nerd Font:size=${if host == "tower" then "12" else "9"}";
                 show-actions = true;
                 width = 75;

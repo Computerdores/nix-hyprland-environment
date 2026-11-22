@@ -11,4 +11,10 @@
             clipboard_control = "write-clipboard write-primary"; # disallow read because of nvim
         };
     };
+    xdg.terminal-exec = {
+        enable = true;
+        settings = {
+            default = [ "kitty.desktop" ];
+        };
+    };
 }
