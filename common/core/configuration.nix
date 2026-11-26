@@ -75,6 +75,7 @@
         uid = 1000;
         openssh.authorizedKeys.keys = [
             "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMRMNRuoiANZpFGcgzVdYvwfpNF839KRyeLVzJA0s5jQ jann@laptopA315"
+            "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFQnBVIpGL9Mk52un4lsel9EFKu6/UGY81KoYHbIaBiu jann@laptopX360"
             "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGNElZg5Rl4XVE5YOc6BBLAjSbzG1pMpS+slOgTbcjbe jann@tower"
         ];
     };
