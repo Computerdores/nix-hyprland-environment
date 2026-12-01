@@ -476,11 +476,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1789144085,
-        "narHash": "sha256-w4yHK0tALWK0daTLmZ8jRn0qUZexx9nvGki1wx4zX6o=",
+        "lastModified": 1796160223,
+        "narHash": "sha256-DXrdfHe2MDpnUtFPmI0WkcK+wGmdSRlHsxYeDQsN5vQ=",
         "owner": "Computerdores",
         "repo": "i3bar-river",
-        "rev": "32d176d791c1b38d006571ae556ae5dfc2bf4b96",
+        "rev": "98fa25f8680c79376303e40d53ab8c2c320eb17d",
         "type": "github"
       },
       "original": {
