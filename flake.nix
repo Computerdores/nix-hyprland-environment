@@ -33,7 +33,7 @@
         };
         private-overlay.url = "git+ssh://git@github.com/Computerdores/nixos-private.git";
         binaryninja = {
-            url = "github:jchv/nix-binary-ninja";
+            url = "github:Computerdores/nix-binary-ninja/additional-icon-path";  # once !18 is merged, change back to: github:jchv/nix-binary-ninja
             inputs.nixpkgs.follows = "nixpkgs";
         };
     };
