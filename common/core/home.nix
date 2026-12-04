@@ -18,4 +18,8 @@
         ../programs/spicetify.nix
         ../programs/signal-desktop.nix
     ];
+
+    home.packages = with pkgs; [
+        imhex
+    ];
 }

@@ -28,7 +28,6 @@
 - bitwarden client for hyprland
 - portal escape notifications
 - nix-run helper: provide all nixpkgs as options in dmenu chooser
-- signal desktop service crashes sometimes
 - investigate direnv
 
 ### High Effort / Wait Required
