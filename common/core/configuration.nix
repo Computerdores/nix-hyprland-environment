@@ -30,6 +30,7 @@
         interfaces.enp34s0.wakeOnLan.enable = true;  # also requires UDP port 9 exception for firewall
         extraHosts = ''
             192.168.188.1   fritz.box
+            192.168.188.10  switch-basement
             192.168.188.47  tower
             192.168.188.49  laptopA315
             192.168.188.138 laptopA315-ethernet
