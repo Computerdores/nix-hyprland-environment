@@ -41,16 +41,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1796387134,
+        "lastModified": 1796394017,
         "narHash": "sha256-He1BXKzLHqjAo0bsVo8RtwzIiSPqeXF1TvUkL5pv+Jg=",
-        "owner": "Computerdores",
+        "owner": "jchv",
         "repo": "nix-binary-ninja",
-        "rev": "b9520e840e6baf3a8258c6b9ee776f03b6aa1237",
+        "rev": "fa4b255d5d7d3510d5c41f59c907d8e9f1a0fa26",
         "type": "github"
       },
       "original": {
-        "owner": "Computerdores",
-        "ref": "additional-icon-path",
+        "owner": "jchv",
         "repo": "nix-binary-ninja",
         "type": "github"
       }
