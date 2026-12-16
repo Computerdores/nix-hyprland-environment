@@ -88,6 +88,12 @@ I store them in `/etc/wireguard`.
 There is no particular reason to choose this location other than convention.
 Also, I would recommend access permissions of `r--------`, because these files contain secret key material.
 
+> How do I temporarily disable the firewall?
+
+To disable (until reboot): `systemctl stop firewall`
+
+To enable: `systemctl start firewall`
+
 ## Packages
 - [sddm-astronaut-theme](https://github.com/Keyitdev/sddm-astronaut-theme) (a series of SDDM themes by [KeyitDev](https://github.com/Keyitdev); self packaged)
 - [i3bar-river](https://github.com/Computerdores/i3bar-river) (i3bar compatible; forked because of inactive maintainer)

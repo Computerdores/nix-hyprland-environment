@@ -10,6 +10,7 @@ in {
         ./hardware-configuration.nix
         ./intel.nix
         ../../common/core/configuration.nix
+        ../../common/programs/steam.nix
     ];
 
     hardware.ckb-next.enable = true;
@@ -55,11 +56,6 @@ in {
     programs.ausweisapp = {
         enable = true;
         openFirewall = true;
-    };
-
-    programs.steam = {
-        enable = true;
-        localNetworkGameTransfers.openFirewall = true;
     };
 
     fileSystems."/mnt/win/c" = {
