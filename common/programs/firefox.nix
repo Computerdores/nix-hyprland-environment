@@ -16,6 +16,7 @@ in {
                 "browser.tabs.closeWindowWithLastTab" = false;
                 "browser.tabs.inTitlebar" = 0; # don't treat the tab bar as client side window decoration
                 "pdfjs.defaultZoomValue" = "page-fit";
+                "pdfjs.sidebarViewOnLoad" = 0; # hide "document outline" by default
                 "privacy.globalprivacycontrol.enabled" = true;
                 "security.default_personal_cert" = "Select Automatically";
                 "widget.use-xdg-desktop-portal.file-picker" = 1; # 1 = true; 2 = false
