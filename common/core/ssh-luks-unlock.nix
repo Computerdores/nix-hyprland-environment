@@ -1,12 +1,6 @@
 { config, lib, pkgs, ... }:
 
 {
-    assertions = [
-        {
-            assertion = config.boot.initrd.systemd.enable;
-            message = "systemd required in initrd";
-        }
-    ];
     # See: https://wiki.nixos.org/wiki/Remote_disk_unlocking
     boot.initrd = {
         availableKernelModules = [ "r8169" ]; # support for network card

@@ -3,20 +3,19 @@
 
     inputs = {
         # when updating the nixpkgs version: beware the multiple URLs that it is contained in!
-        nixpkgs.url = "github:nixos/nixpkgs/release-26.05";
-        nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
+        nixpkgs.url = "github:nixos/nixpkgs/release-26.11";
         home-manager = {
-            url = "github:nix-community/home-manager/release-26.05";
+            url = "github:nix-community/home-manager/release-26.11";
             inputs.nixpkgs.follows = "nixpkgs";
         };
-        hyprland.url = "github:hyprwm/Hyprland";
+        hyprland.url = "github:hyprwm/Hyprland/v0.57.2";
         rose-pine-hyprcursor = {
             url = "github:ndom91/rose-pine-hyprcursor";
             inputs.nixpkgs.follows = "nixpkgs";
             inputs.hyprlang.follows = "hyprland/hyprlang";
         };
         nixvim = {
-            url = "github:nix-community/nixvim/nixos-26.05";
+            url = "github:nix-community/nixvim/nixos-26.11";
         };
         pwndbg = {
             url = "github:pwndbg/pwndbg";
@@ -24,7 +23,7 @@
         };
         i3bar-river = {
             url = "github:Computerdores/i3bar-river?ref=master";
-            inputs.nixpkgs.follows = "nixpkgs-unstable";
+            inputs.nixpkgs.follows = "nixpkgs";
         };
         spicetify-nix.url = "github:Gerg-L/spicetify-nix";
         portal-escape = {
@@ -39,7 +38,7 @@
     };
 
     outputs =
-        inputs@{ self, nixpkgs, home-manager, private-overlay, nixpkgs-unstable, binaryninja, ... }:
+        inputs@{ self, nixpkgs, home-manager, private-overlay, binaryninja, ... }:
         let
             lib = import ./lib.nix (nixpkgs.lib.extend (_: _: home-manager.lib));
             system = "x86_64-linux";
@@ -49,10 +48,6 @@
                 hyprland-pkgs = inputs.hyprland.packages.${system};
                 username = "jann";
                 nixpkgs-version = lib.fileContents "${nixpkgs}/.version";
-                pkgsUnstable = import nixpkgs-unstable {
-                    inherit system;
-                    config.allowUnfree = true;
-                };
             };
             fullArgs = specialArgs_ // {
                 pkgs = import nixpkgs { inherit system; };

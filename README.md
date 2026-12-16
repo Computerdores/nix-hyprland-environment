@@ -29,6 +29,9 @@
 - portal escape notifications
 - nix-run helper: provide all nixpkgs as options in dmenu chooser
 - investigate direnv
+- xdg-desktop-portal-kde pulls in entire Plasma workspace
+  - check what it is currently needed for
+  - look for replacements
 
 ### High Effort / Wait Required
 - terminal file picker (one of the [termfilechooser forks](https://github.com/hunkyburrito/xdg-desktop-portal-termfilechooser) maybe)
@@ -80,7 +83,8 @@ I haven't investigated a more convenient fix, but disabling the wg-quick unit / 
 > How do I delete an old generation?
 
 First, you can list the existing generations using `nixos-rebuild list-generations`.
-After picking the index(es) of the generation(s) you to delete, you can run: `sudo nix-env --profile /nix/var/nix/profiles/system --delete-generations <idx0> <idx1> ...`.
+After picking the index(es) of the generation(s) you to delete, you can run: `sudo nix-env --profile /nix/var/nix/profiles/system --delete-generations {<start>..<end>}`
+(or just space separated indices instead of a range).
 
 > Where do you store your wireguard configs?
 

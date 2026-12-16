@@ -1,13 +1,13 @@
-{ pkgs, ... }:
+{ pkgs, username, ... }:
 {
     imports = [
-        ./hyprlock.nix
-        ./hyprpaper.nix
-        ./i3bar-river
+        ./dunst.nix
         ./fuzzel
         ./hypridle.nix
-        ./dunst.nix
+        ./hyprlock.nix
+        ./hyprpaper.nix
         ./hyprshot.nix
+        ./i3bar-river
         ./xdg-user-dirs.nix
         ../programs/kitty.nix
         ../programs/firefox.nix
@@ -19,7 +19,25 @@
         ../programs/signal-desktop.nix
     ];
 
-    home.packages = with pkgs; [
-        imhex
-    ];
+    home = {
+        inherit username;
+        homeDirectory = "/home/${username}";
+
+        packages = with pkgs; [
+            imhex
+        ];
+
+        pointerCursor = {
+            enable = true;
+            name = "BreezeX-RosePine-Linux";
+            package = pkgs.rose-pine-cursor;
+            size = 24;
+            gtk.enable = true;
+        };
+    };
+
+    programs.discord.enable = true;
+
+    # Let Home Manager install and manage itself.
+    programs.home-manager.enable = true;
 }
