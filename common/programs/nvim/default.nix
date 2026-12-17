@@ -1,4 +1,4 @@
-{ pkgs, inputs, ... }:
+{ inputs, pkgs, ... }:
 
 let
     hoverOpenDocs = false;
@@ -6,6 +6,11 @@ in
 {
     imports = [
         inputs.nixvim.homeModules.nixvim
+    ];
+
+    home.packages = with pkgs; [
+        libtexprintf # for render-markdown
+        ripgrep
     ];
 
     programs.nixvim = {

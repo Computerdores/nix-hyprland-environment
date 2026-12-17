@@ -24,9 +24,6 @@
                     rendered = "";
                 };
             };
-            latex = {
-                enable = false;
-            };
         };
     };
 }
