@@ -465,7 +465,7 @@
         "type": "github"
       }
     },
-    "i3bar-river": {
+    "i3bar-hyprland": {
       "inputs": {
         "flake-utils": "flake-utils_2",
         "nixpkgs": [
@@ -474,17 +474,17 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797436739,
-        "narHash": "sha256-kneCVbtqHrgZaQkZY0PS0hkGgJnYMtnRAwoucCuzBnY=",
+        "lastModified": 1797519809,
+        "narHash": "sha256-bEHPPTsaV2et25Ms4gWx5La5ki8fi07ScewGiV4XHWc=",
         "owner": "Computerdores",
-        "repo": "i3bar-river",
-        "rev": "272c46a0e0ceda475608594141e8107119b4e8ee",
+        "repo": "i3bar-hyprland",
+        "rev": "a2a5238b964a9935d7597aabe8474d2d11d24cde",
         "type": "github"
       },
       "original": {
         "owner": "Computerdores",
         "ref": "master",
-        "repo": "i3bar-river",
+        "repo": "i3bar-hyprland",
         "type": "github"
       }
     },
@@ -739,7 +739,7 @@
         "binaryninja": "binaryninja",
         "home-manager": "home-manager",
         "hyprland": "hyprland",
-        "i3bar-river": "i3bar-river",
+        "i3bar-hyprland": "i3bar-hyprland",
         "nixpkgs": "nixpkgs_3",
         "nixvim": "nixvim",
         "portal-escape": "portal-escape",

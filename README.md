@@ -1,10 +1,5 @@
 
 # Computerdores' NixOS Flake
-## PRs to get back to
-- [MaxVerevkin/i3bar-river#47](https://github.com/MaxVerevkin/i3bar-river/pull/47)
-- [MaxVerevkin/i3bar-river#48](https://github.com/MaxVerevkin/i3bar-river/pull/48)
-- [MaxVerevkin/i3bar-river#49](https://github.com/MaxVerevkin/i3bar-river/pull/49)
-
 ## ToDo
 - yazi: gruvbox
 - fix backlight control for external monitors
@@ -100,7 +95,7 @@ To enable: `systemctl start firewall`
 
 ## Packages
 - [sddm-astronaut-theme](https://github.com/Keyitdev/sddm-astronaut-theme) (a series of SDDM themes by [KeyitDev](https://github.com/Keyitdev); self packaged)
-- [i3bar-river](https://github.com/Computerdores/i3bar-river) (i3bar compatible; forked because of inactive maintainer)
+- [i3bar-hyprland](https://github.com/Computerdores/i3bar-hyprland) (i3bar compatible bar for Hyprland)
 
 ## Credits
 - various posts on [r/unixporn](https://www.reddit.com/r/unixporn/) for great amounts of inspiration

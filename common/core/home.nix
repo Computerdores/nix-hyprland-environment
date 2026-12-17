@@ -7,7 +7,7 @@
         ./hyprlock.nix
         ./hyprpaper.nix
         ./hyprshot.nix
-        ./i3bar-river
+        ./i3bar-hyprland
         ./xdg-user-dirs.nix
         ../programs/kitty.nix
         ../programs/firefox.nix

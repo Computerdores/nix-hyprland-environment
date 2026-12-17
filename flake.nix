@@ -21,8 +21,8 @@
             url = "github:pwndbg/pwndbg";
             inputs.nixpkgs.follows = "nixpkgs";
         };
-        i3bar-river = {
-            url = "github:Computerdores/i3bar-river?ref=master";
+        i3bar-hyprland = {
+            url = "github:Computerdores/i3bar-hyprland?ref=master";
             inputs.nixpkgs.follows = "nixpkgs";
         };
         spicetify-nix.url = "github:Gerg-L/spicetify-nix";
