@@ -5,12 +5,13 @@
         ./ssh-luks-unlock.nix
         ./sddm.nix
         ./nix.nix
-        ../programs/thunderbird.nix
-        ../programs/nmtui-themed.nix
-        ../programs/nix-ld.nix
-        ../programs/sleep-inhibit.nix
         ../programs/audio.nix
         ../programs/kwallet.nix
+        ../programs/localsend.nix
+        ../programs/nix-ld.nix
+        ../programs/nmtui-themed.nix
+        ../programs/sleep-inhibit.nix
+        ../programs/thunderbird.nix
     ];
 
     hardware.bluetooth.enable = true;
@@ -110,7 +111,6 @@
         zip
         unzip
         dig
-        (lib.gtkEnablePortals pkgs pkgs.localsend)
         python3
         file
         wireguard-tools
